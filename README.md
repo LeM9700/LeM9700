@@ -37,11 +37,19 @@ Fondateur de **[MWD](https://mwd-academy.fr)** à Montpellier. Je livre des prod
 - Recherche plein texte PostgreSQL (index GIN, `unaccent`)
 - Code privé
 
-### [luna-bot](https://github.com/LeM9700/luna-bot) : agent conversationnel à mémoire long terme
-`FastAPI` `LangChain` `Node.js` `PostgreSQL` `Stripe`
+### [luna-bot](https://github.com/LeM9700/luna-bot) : agent conversationnel à mémoire sémantique
+`FastAPI` `LangChain` `pgvector` `Node.js` `React` `Docker Compose` `Stripe`
 
-- Mémoire à deux niveaux (session et résumés persistants) réinjectée dans le contexte
-- Architecture découplée bot Telegram / API, abonnement Stripe piloté par webhooks
+- **Mémoire sémantique** : extraction par LLM, déduplication, rappel classé par similarité × importance (pgvector)
+- **Boucle d'amélioration des prompts** : analyse des conversations, nouvelle version activée seulement après validation humaine
+- Sept services orchestrés avec Docker Compose, interface web React de pilotage, abonnement Stripe par webhooks signés
+
+### [erp-intern-backend](https://github.com/LeM9700/erp-intern-backend) : suivi des stagiaires
+`FastAPI` `SQLAlchemy 2 async` `PostgreSQL` `S3 / R2` `pytest`
+
+- Pointage avec photo et règles de temps de travail appliquées côté serveur (durée max, pauses, repos obligatoire)
+- Tâches avec preuves, validation et commentaires, journal d'activité et tableau de bord admin
+- 179 tests pytest, rate limiting, refus de démarrer en production avec des secrets par défaut
 
 ## Comment je travaille
 
