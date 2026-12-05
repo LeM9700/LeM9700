@@ -1,1 +1,75 @@
-# Malik El Boazzati
+<p align="center">
+  <img src="assets/header.svg" alt="Malik El Boazzati, AI Engineer : systèmes agentiques et backends de production" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://lem9700.github.io"><img src="assets/cta.svg" alt="Explorer le portfolio interactif" height="44"></a>
+</p>
+
+Je conçois des systèmes où des agents LLM font du vrai travail métier, et l'infrastructure qui les rend fiables en production : multi-tenant, sécurité, paiements, observabilité.
+
+Fondateur de **[MWD](https://mwd-academy.fr)** à Montpellier. Je livre des produits en production pour des PME de la restauration, de la mobilité électrique et de l'industrie musicale.
+
+## Ce que je construis
+
+| Domaine | Concrètement |
+|---|---|
+| **Agents & LLM** | Pipelines d'extraction par LLM (Claude) avec contrôles et validation humaine, boucle de dev agentique *spec → plan → exec → audit*, intégrations MCP |
+| **Backends SaaS** | FastAPI async, isolation multi-tenant par schéma PostgreSQL, Stripe Connect, workers asynchrones, Redis pub/sub |
+| **Produits** | Apps Flutter publiées sur App Store et Play Store, back-offices React / Next.js |
+<!-- | **Systèmes** | Rust : à réactiver une fois un repo Rust public épinglé | -->
+
+## Projets phares
+
+### [api-kitchen](https://github.com/LeM9700/api-kitchen) : SaaS multi-tenant pour la restauration
+`FastAPI` `SQLAlchemy 2 async` `PostgreSQL` `Redis` `MongoDB` `Stripe Connect` `arq`
+
+- Isolation des données **par schéma PostgreSQL** (`tenant_{slug}`), migrations Alembic appliquées à chaque tenant
+- Auth JWT, refresh tokens révocables et **MFA TOTP** pour les rôles admin, rate limiting, liveness et readiness probes
+- Worker asynchrone séparé (emails, alertes stock, agrégations, cron), **test de charge k6** (baseline p95)
+- Documentation par module métier, `RUNBOOK.md` (rollback, replay des webhooks Stripe), `PRIVACY.md`
+
+### Ô'Stud : plateforme de réservation artistes et studios
+`Flutter` `React` `FastAPI` `PostgreSQL` `Stripe`
+
+- App mobile **en production** sur App Store et Play Store
+- Pipeline de sourcing : Google Places, lecture des sites, **extraction structurée par Claude**, validation admin avant publication, plafond de budget API
+- Recherche plein texte PostgreSQL (index GIN, `unaccent`)
+- Code privé
+
+### [luna-bot](https://github.com/LeM9700/luna-bot) : agent conversationnel à mémoire long terme
+`FastAPI` `LangChain` `Node.js` `PostgreSQL` `Stripe`
+
+- Mémoire à deux niveaux (session et résumés persistants) réinjectée dans le contexte
+- Architecture découplée bot Telegram / API, abonnement Stripe piloté par webhooks
+
+## Comment je travaille
+
+```mermaid
+flowchart LR
+    A[Cadrage métier] --> B[Spec + ADR]
+    B --> C[Agents de dev]
+    C --> D[Review humaine<br/>+ tests CI]
+    D --> E[Staging]
+    E --> F[Prod + runbook]
+```
+
+- Les agents écrivent une large part du code. Je fixe l'architecture, je relis chaque PR, et rien ne part en prod sans tests.
+- Architecture en couches (routes → services → repositories), conventional commits, PR systématiques, documentation par module.
+
+## Stack
+
+**Langages** : Python, TypeScript, Dart, Rust (en apprentissage)
+**Frameworks** : FastAPI, Next.js / React, Flutter
+**Données** : PostgreSQL, Supabase (RLS, pgvector), Redis, MongoDB
+**IA** : Claude / API Anthropic, LangChain, MCP
+**Infra** : Docker, Railway, GitHub Actions
+
+## Certifications
+
+- Titre professionnel Développeur Web et Web Mobile
+- Google Cybersecurity Professional Certificate
+
+## Contact
+
+[mwd-academy.fr](https://mwd-academy.fr) · [LinkedIn](https://www.linkedin.com/in/malik-el-boazzati-38733b372)
