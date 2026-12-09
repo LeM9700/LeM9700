@@ -47,6 +47,13 @@ Benchmark et environnement d'apprentissage par renforcement. Chaque épisode cr�
 - Recherche plein texte PostgreSQL (index GIN, `unaccent`)
 - Code privé
 
+### [Deen](https://github.com/LeM9700/muslimApp) : application de pratique quotidienne, [publiée sur l'App Store](https://apps.apple.com/us/app/deen-coran-hadith-qibla/id6817428500)
+`Flutter` `Firestore` `GitHub Actions` `TestFlight`
+
+- Horaires de prière avec notifications, Coran traduit avec audio, boussole Qibla, hadiths sourcés, quiz quotidien ; interface en français, anglais et arabe
+- Contenu servi seulement après relecture, règles Firestore en lecture seule et refus par défaut ; aucun compte, aucune donnée collectée
+- Planification des notifications isolée du plugin et testée unitairement (96 tests) ; build, signature et envoi sur TestFlight automatisés à chaque tag
+
 ### [luna-bot](https://github.com/LeM9700/luna-bot) : agent conversationnel à mémoire sémantique
 `FastAPI` `LangChain` `pgvector` `Node.js` `React` `Docker Compose` `Stripe`
 
@@ -60,6 +67,13 @@ Benchmark et environnement d'apprentissage par renforcement. Chaque épisode cr�
 - Pointage avec photo et règles de temps de travail appliquées côté serveur (durée max, pauses, repos obligatoire)
 - Tâches avec preuves, validation et commentaires, journal d'activité et tableau de bord admin
 - 179 tests pytest, rate limiting, refus de démarrer en production avec des secrets par défaut
+
+### [Vite & Gourmand](https://github.com/LeM9700/vite-gourmand-app) : commande de menus traiteur, projet du titre professionnel
+`Flutter` `FastAPI` `PostgreSQL` `MongoDB` `JWT` `GitHub Actions`
+
+- App Flutter (web et mobile) et [API FastAPI](https://github.com/LeM9700/vite-gourmand-api) déployées sur Netlify et Railway
+- Trois rôles (client, employé, admin), cycle de vie des commandes, stocks et allergènes, emails transactionnels, statistiques agrégées dans MongoDB
+- 281 tests (97 côté API, 184 côté app, dont tests d'intégration), CI sur chaque push
 
 ## Comment je travaille
 
