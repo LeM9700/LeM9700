@@ -86,7 +86,7 @@ flowchart LR
 ## Certifications
 
 - Titre professionnel Développeur Web et Web Mobile
-- Google Cybersecurity Professional Certificate (Google, Coursera)
+- Google : [Cybersecurity Professional Certificate](https://coursera.org/verify/professional-cert/CJMGLCC4RW8L) (2026, 9 cours : réseaux, Linux, SQL, SIEM, IDS, Python) · [Generative AI Leader Professional Certificate](https://coursera.org/verify/professional-cert/8XU0PUH24ICB) (2026, 5 cours : fondamentaux, agents, déploiement en organisation)
 - Anthropic Academy : [Claude Code in Action](https://verify.skilljar.com/c/h9x7qk6vev7b) (2026) · [Claude 101](https://verify.skilljar.com/c/qrxpui8p36jv) · [Introduction to Claude Cowork](https://verify.skilljar.com/c/8qcmkrcgkpf4) · [AI Fluency for educators](https://verify.skilljar.com/c/58vszsrrohyn) · [AI Fluency for students](https://verify.skilljar.com/c/zaiqj5q8w6wu)
 
 ## Contact
