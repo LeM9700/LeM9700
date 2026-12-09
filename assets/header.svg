@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-labelledby="title desc">
   <title id="title">Malik El Boazzati, AI Engineer</title>
-  <desc id="desc">Séquence animée : un agent exécute spec, plan, exec, audit, puis affiche le nom et le titre.</desc>
+  <desc id="desc">Animated sequence: an agent runs spec, plan, exec, audit, then shows the name and title.</desc>
   <style>
     .bg { fill: #16202E; }
     .rule { stroke: #2B3A4F; stroke-width: 1; }
@@ -49,7 +49,7 @@
     <text class="l l1" x="36" y="48"><tspan class="dim">$</tspan><tspan class="txt"> agent run --profile malik</tspan></text>
 
     <g class="l l2">
-      <text x="36" y="80"><tspan class="sig">spec</tspan><tspan class="dim">    cadrage métier</tspan></text>
+      <text x="36" y="80"><tspan class="sig">spec</tspan><tspan class="dim">    business framing</tspan></text>
       <rect class="bar b2" x="250" y="71" width="140" height="6" rx="3" fill="#3A5BFF"/>
       <text class="ok" x="404" y="80">ok</text>
     </g>
@@ -59,12 +59,12 @@
       <text class="ok" x="404" y="106">ok</text>
     </g>
     <g class="l l4">
-      <text x="36" y="132"><tspan class="sig">exec</tspan><tspan class="dim">    agents de dev</tspan></text>
+      <text x="36" y="132"><tspan class="sig">exec</tspan><tspan class="dim">    coding agents</tspan></text>
       <rect class="bar b4" x="250" y="123" width="140" height="6" rx="3" fill="#3A5BFF"/>
       <text class="ok" x="404" y="132">ok</text>
     </g>
     <g class="l l5">
-      <text x="36" y="158"><tspan class="sig">audit</tspan><tspan class="dim">   review + tests CI</tspan></text>
+      <text x="36" y="158"><tspan class="sig">audit</tspan><tspan class="dim">   review + CI tests</tspan></text>
       <rect class="bar b5" x="250" y="149" width="140" height="6" rx="3" fill="#3A5BFF"/>
       <text class="ok" x="404" y="158">ok</text>
     </g>
@@ -79,7 +79,7 @@
   </g>
   <g class="reveal2">
     <text class="role" x="502" y="154">AI Engineer</text>
-    <text class="role" x="502" y="182">Systèmes agentiques et backends</text>
-    <text class="role" x="502" y="208">de production, Montpellier</text>
+    <text class="role" x="502" y="182">Agentic systems and production</text>
+    <text class="role" x="502" y="208">backends, Montpellier, France</text>
   </g>
 </svg>
