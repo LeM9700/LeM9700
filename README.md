@@ -21,6 +21,16 @@ Fondateur de **[MWD](https://mwd-academy.fr)** à Montpellier. Je livre des prod
 
 ## Projets phares
 
+### [tenant-breach-bench](https://github.com/LeM9700/tenant-breach-bench) : un agent LLM sait-il corriger une fuite entre tenants ?
+`Python` `PostgreSQL` `RLS` `API Anthropic` `Ollama` `pytest` `GitHub Actions`
+
+Benchmark et environnement d'apprentissage par renforcement. Chaque épisode crée une base PostgreSQL multi-tenant avec des failles d'isolation réalistes ; l'agent enquête, prouve la fuite et la corrige.
+
+- **8 familles de failles**, générées par graine : RLS absente, policy trop permissive, `SECURITY DEFINER`, vue, détournement de `search_path`, écriture sans `WITH CHECK`, table possédée par l'application, et un épisode sain pour mesurer la sur-correction
+- **Récompense binaire, sans juge LLM** : des sondes SQL jouent l'attaquant puis un client légitime. La fuite doit être fermée **et** l'application doit encore fonctionner
+- **Résultats** : Claude Haiku 5.5 à 95 %, Sonnet 5.5 à 99 %, aucun correctif destructeur. Les deux modèles ratent la même faille, en raisonnant sur l'état présent plutôt que sur ce qu'un attaquant peut construire
+- **Mesure auditée en public** : faux négatif du vérificateur, faille non notée, réponses tronquées, tous corrigés avec tests de non-régression, changelog et ADR. 181 tests, CI sur PostgreSQL 15, 16 et 17
+
 ### [api-kitchen](https://github.com/LeM9700/api-kitchen) : SaaS multi-tenant pour la restauration
 `FastAPI` `SQLAlchemy 2 async` `PostgreSQL` `Redis` `MongoDB` `Stripe Connect` `arq`
 
@@ -70,13 +80,14 @@ flowchart LR
 **Langages** : Python, TypeScript, Dart, Rust (en apprentissage)
 **Frameworks** : FastAPI, Next.js / React, Flutter
 **Données** : PostgreSQL, Supabase (RLS, pgvector), Redis, MongoDB
-**IA** : Claude / API Anthropic, LangChain, MCP
+**IA** : Claude / API Anthropic, Claude Code, LangChain, MCP, Ollama
 **Infra** : Docker, Railway, GitHub Actions
 
 ## Certifications
 
 - Titre professionnel Développeur Web et Web Mobile
-- Google Cybersecurity Professional Certificate
+- Google Cybersecurity Professional Certificate (Google, Coursera)
+- Anthropic Academy : [Claude Code in Action](https://verify.skilljar.com/c/h9x7qk6vev7b) (2026) · [Claude 101](https://verify.skilljar.com/c/qrxpui8p36jv) · [Introduction to Claude Cowork](https://verify.skilljar.com/c/8qcmkrcgkpf4) · [AI Fluency for educators](https://verify.skilljar.com/c/58vszsrrohyn) · [AI Fluency for students](https://verify.skilljar.com/c/zaiqj5q8w6wu)
 
 ## Contact
 
